@@ -1,0 +1,26 @@
+Build a "Collaborative Budgeting Platform," a full-stack, real-time application for families or partners to manage their finances together. This system will require secure user accounts and a persistent backend to store all financial data. The platform's key feature is its shared workspace where multiple users can log expenses, set budgets for different categories, and see their collective financial picture in real-time. The system must track all transactions, categorize them, and provide analytics on joint spending habits.
+
+#### System Architecture
+* **Frontend**: A responsive SPA built with a modern framework (e.g., React, Vue).
+* **Backend**: A secure RESTful or GraphQL API, potentially with WebSockets for real-time updates.
+* **Database**: A relational database (e.g., PostgreSQL) to handle users, shared budgets, and transactions.
+
+#### Core Features
+* **Shared Workspace & User Roles**:
+    * A user can create a household and invite others to join.
+    * All members of the household share the same transaction log and budgets.
+* **Transaction Logging**:
+    * Any member can log an expense or income, specifying the amount, category, and a description.
+    * The log should indicate which user added each transaction.
+* **Budgeting**:
+    * Users can create monthly budgets for specific categories (e.g., "$600 for Groceries").
+    * The dashboard must display progress bars for each budget, showing how much has been spent vs. the budgeted amount. These must update in real-time as new expenses are logged.
+* **Analytics Dashboard**:
+    * A shared dashboard with charts showing spending breakdowns by category and by person.
+    * A cash flow report that tracks the household's income vs. expenses over time.
+* **Notifications**:
+    * The system should be able to send notifications (e.g., email) when a budget is nearing its limit.
+
+#### Security Requirements
+* All financial data must be encrypted at rest and in transit.
+* The system must be secure against common web vulnerabilities (XSS, CSRF, etc.).
